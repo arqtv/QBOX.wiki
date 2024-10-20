@@ -22,4 +22,4 @@ https://www.aliexpress.com/item/1005006133348282.html?spm=a2g0o.detail.0.0.5fa8a
 
 QBox front panels and mounting kits for these LCDs are available from
 
-[https:qbox.viota.io](https:qbox.viota.io)
+[https://qbox.viota.io](https:qbox.viota.io)

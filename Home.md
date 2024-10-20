@@ -10,7 +10,7 @@ These may be copied to your own CAD/CAM applications and modified to provide you
 
 The firmware and config files for the QBox LCD's are [here](https://github.com/arqtv/QBOX/blob/main/QBox_Start.zip)
  
-Currently supported LCD's are ...
+Currently supported LCD's are using st7789v and ili9341 controllers and include front panels for these LCDs ...
 
 https://www.waveshare.com/wiki/2.8inch_Capacitive_Touch_LCD
 

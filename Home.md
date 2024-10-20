@@ -11,10 +11,10 @@ These may be copied to your own CAD/CAM applications and modified to provide you
 The firmware and config files for the QBox LCD's are [here](https://github.com/arqtv/QBOX/blob/main/QBox_Start.zip)
  
 Currently supported LCD's are ...
-[
-](https://www.waveshare.com/wiki/2.8inch_Capacitive_Touch_LCD)[
-](https://www.waveshare.com/wiki/2.4inch_LCD_Module)[
-](https://www.waveshare.com/wiki/2.8inch_DSI_LCD)[
+
+https://www.waveshare.com/wiki/2.8inch_Capacitive_Touch_LCD
+https://www.waveshare.com/wiki/2.4inch_LCD_Module
+https://www.waveshare.com/wiki/2.8inch_DSI_LCD
 
 
 ](https://www.aliexpress.com/item/1005006133348282.html?spm=a2g0o.detail.0.0.5fa8aQJSaQJSLn&mp=1)

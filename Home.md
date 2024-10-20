@@ -13,6 +13,7 @@ The firmware and config files for the QBox LCD's are [here](https://github.com/a
 Currently supported LCD's are ...
 
 https://www.waveshare.com/wiki/2.8inch_Capacitive_Touch_LCD
+
 https://www.waveshare.com/wiki/2.4inch_LCD_Module
 https://www.waveshare.com/wiki/2.8inch_DSI_LCD
 

@@ -15,5 +15,7 @@ Currently supported LCD's are ...
 ](https://www.waveshare.com/wiki/2.8inch_Capacitive_Touch_LCD)[
 ](https://www.waveshare.com/wiki/2.4inch_LCD_Module)[
 ](https://www.waveshare.com/wiki/2.8inch_DSI_LCD)[
+
+
 ](https://www.aliexpress.com/item/1005006133348282.html?spm=a2g0o.detail.0.0.5fa8aQJSaQJSLn&mp=1)
 

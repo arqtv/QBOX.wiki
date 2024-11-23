@@ -4,7 +4,7 @@ Here you will find Installation Guides and other Documentation for QBox Products
 
 The hardware and firmware for this Project is Open Source and free to use without restriction. Please use entirely at your own risk as no liability is assumed. Please see [Unlicensed](https://choosealicense.com/licenses/unlicense/) for more details.
 
-To 3D Print or CNC your own parts the STEP files for the various QBox parts are located at [TBA](https://qbox/viota.i) WORK IN PROGRESS.
+To 3D Print or CNC your own parts the STEP files for the various QBox parts are located at [TBA](https://qbox/viota.io) WORK IN PROGRESS.
 
 These may be copied to your own CAD/CAM applications and modified to provide your own custom parts.
 
